@@ -1,0 +1,31 @@
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+    Scanner ob=new Scanner(System.in);
+    int n=ob.nextInt();
+    int m[][]=new int[n][n];
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n;j++){
+            m[i][j]=sc.nextInt();
+        }
+    }
+    int c=0;
+    int selectnumber=sc.nextInt();
+    for(int i=0;i<m.length;i++){
+        for(int j=0;j<m[0].length;j++){
+            if(selectnumber==m[i][j]){
+                System.out.print("["+m[i][j]+"] ");
+                c++;
+            }
+            else{
+                System.out.print(m[i][j]+" ");
+            }
+        }
+        System.out.println();
+    }
+    System.out.print("Number "+selectnumber+" appeared "+c+" time(s)");
+
+
+    }
+}
